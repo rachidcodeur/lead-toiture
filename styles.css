@@ -294,11 +294,11 @@ h1 {
 }
 
 .lt-keyword {
-  color: var(--lt-accent-secondary);
+  color: var(--lt-primary);
 }
 
 .lt-brand {
-  color: var(--lt-accent-secondary);
+  color: var(--lt-primary);
 }
 
 h2 {
@@ -325,36 +325,12 @@ h3 {
   flex-wrap: wrap;
   gap: 16px;
   margin-bottom: 30px;
-  opacity: 0;
-  transform: translateY(var(--lt-anim-offset));
-  transition:
-    opacity var(--lt-anim-duration) var(--lt-anim-ease),
-    transform var(--lt-anim-duration) var(--lt-anim-ease);
-  transition-delay: 0.35s;
-}
-
-.lt-hero.lt-hero-ready .lt-hero-actions {
-  opacity: 1;
-  transform: translateY(0);
-  transition-delay: 0.35s;
 }
 
 .lt-hero-meta {
   display: flex;
   flex-wrap: wrap;
   gap: 24px;
-  opacity: 0;
-  transform: translateY(var(--lt-anim-offset));
-  transition:
-    opacity var(--lt-anim-duration) var(--lt-anim-ease),
-    transform var(--lt-anim-duration) var(--lt-anim-ease);
-  transition-delay: 0.55s;
-}
-
-.lt-hero.lt-hero-ready .lt-hero-meta {
-  opacity: 1;
-  transform: translateY(0);
-  transition-delay: 0.55s;
 }
 
 .lt-meta-item {
@@ -1170,15 +1146,11 @@ h3 {
 
 .lt-animate {
   opacity: 0;
-  transform: translateY(var(--lt-anim-offset));
-  transition:
-    opacity var(--lt-anim-duration) var(--lt-anim-ease),
-    transform var(--lt-anim-duration) var(--lt-anim-ease);
+  transition: opacity var(--lt-anim-duration) var(--lt-anim-ease);
 }
 
 .lt-animate.lt-visible {
   opacity: 1;
-  transform: translateY(0);
 }
 
 /* Délai léger pour éléments en duo (ex. hero) */
@@ -1189,23 +1161,9 @@ h3 {
 /* Entrée hero au chargement : contenu puis image avec décalage */
 .lt-hero .lt-hero-content.lt-animate,
 .lt-hero .lt-hero-side.lt-animate {
-  opacity: 0;
-  transform: translateY(var(--lt-anim-offset));
-  transition:
-    opacity var(--lt-anim-duration) var(--lt-anim-ease),
-    transform var(--lt-anim-duration) var(--lt-anim-ease);
-}
-
-.lt-hero.lt-hero-ready .lt-hero-content.lt-animate {
   opacity: 1;
-  transform: translateY(0);
-  transition-delay: 0s;
-}
-
-.lt-hero.lt-hero-ready .lt-hero-side.lt-animate {
-  opacity: 1;
-  transform: translateY(0);
-  transition-delay: 0.18s;
+  transform: none;
+  transition: none;
 }
 
 /* Grilles : apparition en léger décalage (stagger) */
